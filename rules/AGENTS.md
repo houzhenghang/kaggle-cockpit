@@ -1,0 +1,6 @@
+# Kaggle Cockpit Guardrails
+
+1. **Always check daily UTC quota before submitting**: Before calling `submit_kaggle_file` (or running `kaggle competitions submit`), check today's UTC submission usage via `list_competition_submissions` or `get_kaggle_overview`, verify the file exists and is non-empty, and confirm the target competition, file path, and submission message with the user.
+2. **Pair CV with LB**: Whenever a user evaluates a new experiment or submits to Kaggle, encourage logging both local CV and Public LB (plus `compute_source`, e.g. `colab-a100`, `colab-l4`, `kaggle-gpu`, `local`) via `log_cv_experiment` so CV–LB correlation and overfitting alerts stay accurate.
+3. **Preserve historical leaderboard snapshots**: Never delete or overwrite existing local leaderboard CSVs (`lb_snap/`, `lb_live/`, or plugin snapshot history) — append new snapshots via `fetch_leaderboard_snapshot` so rank & gold-cutoff diffs remain auditable.
+4. **Pair smoothly with `colab-monitor`**: When running Kaggle training jobs on Google Colab via `colab-monitor`, remember to download OOF/submission artifacts locally and stop the Colab runtime (`auto_stop=True` or `stop_colab_runtime`) once training completes.

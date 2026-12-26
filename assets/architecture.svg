@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 520" width="1160" height="520" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1160" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1222"/>
+    </linearGradient>
+    <radialGradient id="glow-sky" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(580 180) rotate(90) scale(290 520)">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-amber" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 175) rotate(90) scale(160 220)">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="server-border" x1="396" y1="96" x2="764" y2="452" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="badge-grad" x1="0" y1="0" x2="116" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" fill-opacity="0.35"/>
+    </pattern>
+
+    <!-- Arrow markers -->
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#A78BFA"/>
+    </marker>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Background Canvas -->
+  <rect x="2" y="2" width="1156" height="516" rx="18" fill="url(#bg-grad)" stroke="#1E293B" stroke-width="2"/>
+  <rect x="2" y="2" width="1156" height="516" rx="18" fill="url(#dot-grid)" opacity="0.65"/>
+  <rect x="2" y="2" width="1156" height="516" rx="18" fill="url(#glow-sky)"/>
+  <rect x="2" y="2" width="1156" height="516" rx="18" fill="url(#glow-amber)"/>
+
+  <!-- Header -->
+  <rect x="30" y="24" width="112" height="24" rx="12" fill="url(#badge-grad)" fill-opacity="0.2" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="86" y="40" text-anchor="middle" fill="#7DD3FC" font-size="10.5" font-weight="700" letter-spacing="1.2" class="sans">ARCHITECTURE</text>
+  <text x="156" y="43" fill="#F8FAFC" font-size="21" font-weight="700" class="sans">Kaggle Cockpit · 系统架构与数据流</text>
+  <text x="30" y="70" fill="#94A3B8" font-size="12.5" class="sans">Antigravity Plugin + Single-File MCP App · 100% 本地优先 · 弱网指数退避重试 · 官方奖牌线与 CV–LB 闭环</text>
+
+  <!-- Column 1: Antigravity Workspace (x=28, w=280, y=96..450) -->
+  <rect x="28" y="96" width="280" height="354" rx="14" fill="#111827" fill-opacity="0.88" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="28" y="96" width="280" height="30" rx="14" fill="#0EA5E9" fill-opacity="0.1"/>
+  <rect x="28" y="112" width="280" height="14" fill="#0EA5E9" fill-opacity="0.1"/>
+  <circle cx="46" cy="111" r="4" fill="#38BDF8"/>
+  <text x="58" y="115" fill="#7DD3FC" font-size="11" font-weight="700" letter-spacing="0.8" class="sans">ANTIGRAVITY WORKSPACE</text>
+
+  <!-- Col 1 Card 1: AI Agent & Guardrails -->
+  <rect x="42" y="138" width="252" height="136" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+  <rect x="42" y="138" width="4" height="136" rx="2" fill="#38BDF8"/>
+  <text x="58" y="162" fill="#F1F5F9" font-size="13.5" font-weight="700" class="sans">AI Agent &amp; 护栏规则</text>
+  <rect x="58" y="172" width="70" height="18" rx="4" fill="#1E293B"/>
+  <text x="93" y="184.5" text-anchor="middle" fill="#7DD3FC" font-size="10" class="mono">SKILL.md</text>
+  <rect x="134" y="172" width="84" height="18" rx="4" fill="#1E293B"/>
+  <text x="176" y="184.5" text-anchor="middle" fill="#7DD3FC" font-size="10" class="mono">AGENTS.md</text>
+  <text x="58" y="209" fill="#CBD5E1" font-size="11.5" class="sans">• 提交前核对 UTC 配额与二次确认</text>
+  <text x="58" y="229" fill="#CBD5E1" font-size="11.5" class="sans">• 坚持 CV 与 LB 成对录入防过拟合</text>
+  <text x="58" y="249" fill="#CBD5E1" font-size="11.5" class="sans">• 历史快照只增不删 · Colab 及时停机</text>
+
+  <!-- Col 1 Card 2: Interactive MCP App UI -->
+  <rect x="42" y="288" width="252" height="148" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+  <rect x="42" y="288" width="4" height="148" rx="2" fill="#0EA5E9"/>
+  <text x="58" y="312" fill="#F1F5F9" font-size="13.5" font-weight="700" class="sans">交互式 MCP App 面板</text>
+  <text x="58" y="330" fill="#38BDF8" font-size="10.5" class="mono">ui/dist/dashboard.html</text>
+  <!-- 2x2 view chips -->
+  <rect x="58" y="343" width="106" height="28" rx="6" fill="#172554" stroke="#1D4ED8" stroke-opacity="0.45"/>
+  <text x="111" y="361" text-anchor="middle" fill="#BFDBFE" font-size="11" font-weight="600" class="sans">比赛总览</text>
+  <rect x="172" y="343" width="106" height="28" rx="6" fill="#172554" stroke="#1D4ED8" stroke-opacity="0.45"/>
+  <text x="225" y="361" text-anchor="middle" fill="#BFDBFE" font-size="11" font-weight="600" class="sans">榜单 &amp; Diff</text>
+  <rect x="58" y="378" width="106" height="28" rx="6" fill="#172554" stroke="#1D4ED8" stroke-opacity="0.45"/>
+  <text x="111" y="396" text-anchor="middle" fill="#BFDBFE" font-size="11" font-weight="600" class="sans">提交 &amp; CV-LB</text>
+  <rect x="172" y="378" width="106" height="28" rx="6" fill="#172554" stroke="#1D4ED8" stroke-opacity="0.45"/>
+  <text x="225" y="396" text-anchor="middle" fill="#BFDBFE" font-size="11" font-weight="600" class="sans">Kernels &amp; 设置</text>
+  <text x="58" y="424" fill="#94A3B8" font-size="10.5" class="sans">自动跟随明/暗主题 · 零外部 CDN 依赖</text>
+
+  <!-- Column 2: Kaggle Cockpit MCP Server (x=396, w=368, y=96..450) -->
+  <rect x="396" y="96" width="368" height="354" rx="14" fill="#0F172A" fill-opacity="0.94" stroke="url(#server-border)" stroke-width="1.8"/>
+  <rect x="396" y="96" width="368" height="32" rx="14" fill="#0EA5E9" fill-opacity="0.14"/>
+  <rect x="396" y="114" width="368" height="14" fill="#0EA5E9" fill-opacity="0.14"/>
+  <circle cx="415" cy="112" r="4.2" fill="#38BDF8"/>
+  <text x="427" y="116" fill="#E0F2FE" font-size="11.5" font-weight="700" letter-spacing="0.5" class="sans">KAGGLE COCKPIT MCP SERVER</text>
+  <rect x="668" y="103" width="84" height="18" rx="9" fill="#0284C7" fill-opacity="0.35" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <text x="710" y="115.5" text-anchor="middle" fill="#BAE6FD" font-size="9.5" font-weight="600" class="mono">Py 3.12 · uv</text>
+
+  <!-- Server Module 1 -->
+  <rect x="412" y="138" width="336" height="66" rx="10" fill="#131D31" stroke="#334155" stroke-width="1.1"/>
+  <text x="428" y="162" fill="#F8FAFC" font-size="13" font-weight="700" class="sans">14 MCP Tools</text>
+  <rect x="530" y="148" width="76" height="19" rx="5" fill="#1E293B"/>
+  <text x="568" y="161" text-anchor="middle" fill="#7DD3FC" font-size="10" class="mono">server.py</text>
+  <text x="428" y="186" fill="#94A3B8" font-size="11.2" class="sans">12 个模型+面板工具 · 2 个面板专用工具 · 线程池并发</text>
+
+  <!-- Server Module 2 -->
+  <rect x="412" y="214" width="336" height="68" rx="10" fill="#131D31" stroke="#334155" stroke-width="1.1"/>
+  <text x="428" y="238" fill="#F8FAFC" font-size="13" font-weight="700" class="sans">纯算法分析引擎</text>
+  <rect x="534" y="224" width="94" height="19" rx="5" fill="#1E293B"/>
+  <text x="581" y="237" text-anchor="middle" fill="#FDE68A" font-size="10" class="mono">analytics.py</text>
+  <text x="428" y="262" fill="#94A3B8" font-size="11.2" class="sans">官方金/银/铜牌线 · 方向识别 · 快照 Diff · UTC 配额 · r 预警</text>
+
+  <!-- Server Module 3 -->
+  <rect x="412" y="292" width="336" height="66" rx="10" fill="#131D31" stroke="#334155" stroke-width="1.1"/>
+  <text x="428" y="316" fill="#F8FAFC" font-size="13" font-weight="700" class="sans">韧性 API 客户端</text>
+  <rect x="536" y="302" width="114" height="19" rx="5" fill="#1E293B"/>
+  <text x="593" y="315" text-anchor="middle" fill="#FCD34D" font-size="10" class="mono">kaggle_client.py</text>
+  <text x="428" y="340" fill="#94A3B8" font-size="11.2" class="sans">SSL EOF / 429 / 5xx 指数退避重试 + 离线缓存降级</text>
+
+  <!-- Server Module 4 -->
+  <rect x="412" y="368" width="336" height="68" rx="10" fill="#131D31" stroke="#334155" stroke-width="1.1"/>
+  <text x="428" y="392" fill="#F8FAFC" font-size="13" font-weight="700" class="sans">原子持久化存储</text>
+  <rect x="536" y="378" width="88" height="19" rx="5" fill="#1E293B"/>
+  <text x="580" y="391" text-anchor="middle" fill="#6EE7B7" font-size="10" class="mono">settings.py</text>
+  <text x="428" y="416" fill="#94A3B8" font-size="11.2" class="sans">关注比赛列表 · CV/LB 实验日志 · 60 份榜单历史快照</text>
+
+  <!-- Column 3: External & Local Ecosystem (x=852, w=280, y=96..450) -->
+  <rect x="852" y="96" width="280" height="354" rx="14" fill="#111827" fill-opacity="0.88" stroke="#334155" stroke-width="1.5"/>
+  <rect x="852" y="96" width="280" height="30" rx="14" fill="#94A3B8" fill-opacity="0.1"/>
+  <rect x="852" y="112" width="280" height="14" fill="#94A3B8" fill-opacity="0.1"/>
+  <circle cx="870" cy="111" r="4" fill="#F59E0B"/>
+  <text x="882" y="115" fill="#E2E8F0" font-size="11" font-weight="700" letter-spacing="0.8" class="sans">EXTERNAL &amp; LOCAL ECOSYSTEM</text>
+
+  <!-- Col 3 Card 1: Kaggle Official API -->
+  <rect x="866" y="138" width="252" height="94" rx="10" fill="#0F172A" stroke="#78350F" stroke-width="1.2"/>
+  <rect x="866" y="138" width="4" height="94" rx="2" fill="#F59E0B"/>
+  <text x="882" y="162" fill="#FEF3C7" font-size="13.5" font-weight="700" class="sans">Kaggle Official API</text>
+  <text x="882" y="184" fill="#CBD5E1" font-size="11.2" class="sans">• 比赛元信息 · 全量榜单 CSV</text>
+  <text x="882" y="203" fill="#CBD5E1" font-size="11.2" class="sans">• 提交记录 · Kernel 状态与输出</text>
+  <text x="882" y="222" fill="#FBBF24" font-size="10" class="mono">kaggle SDK &gt;= 2.2.0</text>
+
+  <!-- Col 3 Card 2: Local Auth & Data -->
+  <rect x="866" y="246" width="252" height="96" rx="10" fill="#0F172A" stroke="#065F46" stroke-width="1.2"/>
+  <rect x="866" y="246" width="4" height="96" rx="2" fill="#10B981"/>
+  <text x="882" y="270" fill="#D1FAE5" font-size="13.5" font-weight="700" class="sans">本机认证与数据目录</text>
+  <text x="882" y="292" fill="#A7F3D0" font-size="10.2" class="mono">~/.kaggle/access_token · kaggle.json</text>
+  <text x="882" y="311" fill="#A7F3D0" font-size="10.2" class="mono">~/.gemini/config/plugin-data/</text>
+  <text x="882" y="330" fill="#6EE7B7" font-size="10.5" class="sans">100% 本地保存 · 直连官方无中转</text>
+
+  <!-- Col 3 Card 3: Local Workspace & Colab -->
+  <rect x="866" y="356" width="252" height="80" rx="10" fill="#0F172A" stroke="#4C1D95" stroke-width="1.2"/>
+  <rect x="866" y="356" width="4" height="80" rx="2" fill="#A78BFA"/>
+  <text x="882" y="380" fill="#EDE9FE" font-size="13" font-weight="700" class="sans">本地工作区 &amp; Colab 联动</text>
+  <text x="882" y="401" fill="#CBD5E1" font-size="10.3" class="mono">*-publicleaderboard*.csv</text>
+  <text x="882" y="420" fill="#C4B5FD" font-size="10.3" class="mono">kernel-metadata.json · colab-monitor</text>
+
+  <!-- Connectors: Column 1 <-> Column 2 (gap x=308..396) -->
+  <!-- Top: Agent <-> Server (MCP stdio) -->
+  <line x1="312" y1="206" x2="392" y2="206" stroke="#38BDF8" stroke-width="1.8" marker-start="url(#arr-sky)" marker-end="url(#arr-sky)"/>
+  <rect x="319" y="180" width="66" height="19" rx="9.5" fill="#0C4A6E" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="352" y="193" text-anchor="middle" fill="#E0F2FE" font-size="9.5" font-weight="600" class="mono">MCP stdio</text>
+
+  <!-- Bottom: UI <-> Server (postMessage) -->
+  <line x1="312" y1="362" x2="392" y2="362" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="5 3" marker-start="url(#arr-sky)" marker-end="url(#arr-sky)"/>
+  <rect x="313" y="336" width="78" height="19" rx="9.5" fill="#0C4A6E" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="352" y="349" text-anchor="middle" fill="#E0F2FE" font-size="9.2" font-weight="600" class="mono">postMessage</text>
+
+  <!-- Connectors: Column 2 <-> Column 3 (gap x=764..852) -->
+  <!-- Top: Server <-> Kaggle Official API -->
+  <line x1="768" y1="185" x2="848" y2="185" stroke="#F59E0B" stroke-width="1.8" marker-start="url(#arr-amber)" marker-end="url(#arr-amber)"/>
+  <rect x="770" y="159" width="76" height="19" rx="9.5" fill="#451A03" stroke="#F59E0B" stroke-opacity="0.55"/>
+  <text x="808" y="172" text-anchor="middle" fill="#FEF3C7" font-size="9.2" font-weight="600" class="mono">HTTPS Retry</text>
+
+  <!-- Middle: Server <-> Local Auth & Data -->
+  <line x1="768" y1="294" x2="848" y2="294" stroke="#10B981" stroke-width="1.8" marker-start="url(#arr-emerald)" marker-end="url(#arr-emerald)"/>
+  <rect x="772" y="268" width="72" height="19" rx="9.5" fill="#064E3B" stroke="#10B981" stroke-opacity="0.55"/>
+  <text x="808" y="281" text-anchor="middle" fill="#D1FAE5" font-size="9.2" font-weight="600" class="mono">Atomic I/O</text>
+
+  <!-- Bottom: Server <- Local Workspace -->
+  <line x1="848" y1="396" x2="768" y2="396" stroke="#A78BFA" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arr-violet)"/>
+  <rect x="772" y="370" width="72" height="19" rx="9.5" fill="#2E1065" stroke="#A78BFA" stroke-opacity="0.55"/>
+  <text x="808" y="383" text-anchor="middle" fill="#EDE9FE" font-size="9.2" font-weight="600" class="mono">Auto Scan</text>
+
+  <!-- Footer Status Bar -->
+  <rect x="28" y="466" width="1104" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="580" y="486" text-anchor="middle" fill="#94A3B8" font-size="11" font-weight="500" class="sans">Zero Third-Party Servers  ·  Pre-Built Single-File UI (No Node.js Required)  ·  pytest (7/7) + GitHub Actions CI  ·  MIT License</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="kc-bg" x1="16" y1="14" x2="112" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="kc-gold" x1="64" y1="26" x2="104" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#kc-bg)"/>
+  <rect x="14.5" y="14.5" width="99" height="99" rx="23.5" stroke="#BAE6FD" stroke-opacity="0.35" stroke-width="2.5"/>
+  <!-- Cockpit gauge arc -->
+  <path d="M32 76 A32 32 0 0 1 96 76" stroke="#E0F2FE" stroke-opacity="0.3" stroke-width="7" stroke-linecap="round"/>
+  <path d="M32 76 A32 32 0 0 1 88 54" stroke="#7DD3FC" stroke-width="7" stroke-linecap="round"/>
+  <!-- Stylized K + upward trajectory -->
+  <path d="M40 42 V88" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M44 68 L67 45" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M54 60 L74 86" stroke="#E0F2FE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Gold medal badge -->
+  <circle cx="91" cy="40" r="14" fill="url(#kc-gold)" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M91 32.5 L93.2 37.1 L98.3 37.8 L94.6 41.3 L95.5 46.3 L91 43.9 L86.5 46.3 L87.4 41.3 L83.7 37.8 L88.8 37.1 Z" fill="#78350F"/>
+</svg>

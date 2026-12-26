@@ -1,0 +1,12 @@
+{
+  "name": "kaggle-cockpit",
+  "displayName": "Kaggle Cockpit",
+  "description": "Competition cockpit and MCP App dashboard for Kaggle: track live leaderboards, official medal cutoffs & snapshot diffs, daily UTC submission quotas, CV vs LB correlation, and remote Kernel status.",
+  "version": "0.2.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 Kaggle Cockpit 面板，查看关注比赛的榜单排名、金牌线分差和今日剩余提交次数",
+    "扫描我本地的 Kaggle 工作区目录并导入历史榜单快照，对比最新排名变化",
+    "查看我最近的 Kaggle Kernel 运行状态，并把最新实验的 CV 和 LB 记录进面板"
+  ]
+}
